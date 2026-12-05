@@ -154,8 +154,8 @@ document.addEventListener('DOMContentLoaded', () => {
   // El ID es lo que va después de "v=" en la URL de YouTube.
   // Ejemplo: youtube.com/watch?v=AbC123xyz00  ->  id: 'AbC123xyz00'
   const LIVE_TRACKS = [
-    { title: 'BLESSD EN VIVO // SET 01', id: 'https://www.youtube.com/watch?v=4vRqws6bGlc&list=RD4vRqws6bGlc&start_radio=1' },
-    { title: 'BLESSD EN VIVO // SET 02', id: 'https://www.youtube.com/watch?v=Ah_zZJ34OWc&list=RDAh_zZJ34OWc&start_radio=1' }
+    { title: 'BLESSD EN VIVO // SET 01', id: '4vRqws6bGlc&list=RD4vRqws6bGlc&start_radio=1' },
+    { title: 'BLESSD EN VIVO // SET 02', id: 'Ah_zZJ34OWc&list=RDAh_zZJ34OWc&start_radio=1' }
   ];
 
   const playBtn = document.getElementById('play-preview-btn');
